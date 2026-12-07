@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trang danh sách sản phẩm dành cho nữ">
+  <title>Women's Products</title>
+
+  <!-- File CSS chính của trang -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== PHẦN NỘI DUNG CHÍNH ===================== -->
+  <div class="wrap">
+
+    <!-- Tiêu đề + thanh tab danh mục -->
+    <div class="head">
+      <h2>Women's Products</h2>
+
+      <!-- Các tab (All, Clothings, Bags...) được tạo bằng JavaScript -->
+      <nav id="tabs" aria-label="Danh mục"></nav>
+    </div>
+
+    <!-- Lưới 2 phần: bên trái là sản phẩm, bên phải là banner -->
+    <div class="grid">
+
+      <!-- Danh sách sản phẩm, được render bằng JavaScript -->
+      <div class="list" id="list">
+        <noscript>
+          <p class="empty">Vui lòng bật JavaScript để xem sản phẩm.</p>
+        </noscript>
+      </div>
+
+      <!-- Banner quảng cáo bên phải -->
+      <!-- Banner quảng cáo bên phải (chữ FOR WOMEN và nút đỏ đã có sẵn trong ảnh) -->
+      <aside class="promo">
+        <img src="images/banner.jpg" alt="For Women">
+        <!-- Link trong suốt phủ lên banner, bấm vào để xem tất cả -->
+        <a class="viewall" id="viewall" href="#" aria-label="View all"></a>
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- Hộp hiển thị số lượng giỏ hàng -->
+  <div class="cart">Giỏ hàng: <span id="count">0</span></div>
+
+  <!-- Thông báo nhỏ khi thêm vào giỏ hàng -->
+  <div class="toast" id="toast"></div>
+
+  <!-- File JavaScript, đặt cuối body để HTML load xong trước -->
+  <script src="js/script.js"></script>
+</body>
+</html>

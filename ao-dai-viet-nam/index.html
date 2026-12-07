@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAD - Sản phẩm bán chạy</title>
+
+  <!-- Font chữ Quicksand -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Thư viện icon Font Awesome (icon người dùng, giỏ hàng, kính lúp) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- File CSS của trang -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== THANH MENU (HEADER) ===================== -->
+  <header class="header">
+
+    <!-- Logo -->
+    <a href="#" class="logo">NA<span>.</span>D</a>
+
+    <!-- Menu chính -->
+    <nav class="menu">
+      <ul>
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Váy</a></li>
+        <li><a href="#">Áo</a></li>
+        <li><a href="#">Quần</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- Icon người dùng + giỏ hàng + ô tìm kiếm -->
+    <div class="header-right">
+      <a href="#" class="icon" title="Tài khoản"><i class="fa-solid fa-user"></i></a>
+      <a href="#" class="icon" title="Giỏ hàng"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      <form class="search" action="#">
+        <input type="text" placeholder="Search..">
+        <button type="submit" title="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+    </div>
+
+  </header>
+
+
+  <!-- ===================== SẢN PHẨM BÁN CHẠY ===================== -->
+  <main class="container">
+
+    <h2 class="title">Sản phẩm bán chạy</h2>
+
+    <!-- Khung chứa các sản phẩm, dùng display: flex để xếp hàng ngang -->
+    <div class="product-list">
+
+      <!-- Sản phẩm 1 -->
+      <div class="product">
+        <img src="images/sp1.jpg" alt="Áo dài hoa nhí">
+        <p class="name">Áo dài hoa nhí</p>
+        <p class="price">250.000<span class="currency">đ</span></p>
+        <button class="btn-cart" type="button" title="Thêm vào giỏ">
+          <i class="fa-solid fa-bag-shopping"></i> Mua ngay
+        </button>
+      </div>
+
+      <!-- Sản phẩm 2 -->
+      <div class="product">
+        <img src="images/sp2.jpg" alt="Áo dài lụa hồng">
+        <p class="name">Áo dài lụa hồng</p>
+        <p class="price">420.000<span class="currency">đ</span></p>
+        <button class="btn-cart" type="button" title="Thêm vào giỏ">
+          <i class="fa-solid fa-bag-shopping"></i> Mua ngay
+        </button>
+      </div>
+
+      <!-- Sản phẩm 3 -->
+      <div class="product">
+        <img src="images/sp3.jpg" alt="Áo dài gấm hoa">
+        <p class="name">Áo dài gấm hoa</p>
+        <p class="price">390.000<span class="currency">đ</span></p>
+        <button class="btn-cart" type="button" title="Thêm vào giỏ">
+          <i class="fa-solid fa-bag-shopping"></i> Mua ngay
+        </button>
+      </div>
+
+      <!-- Sản phẩm 4 -->
+      <div class="product">
+        <img src="images/sp4.jpg" alt="Áo dài cách tân">
+        <p class="name">Áo dài cách tân</p>
+        <p class="price">520.000<span class="currency">đ</span></p>
+        <button class="btn-cart" type="button" title="Thêm vào giỏ">
+          <i class="fa-solid fa-bag-shopping"></i> Mua ngay
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
