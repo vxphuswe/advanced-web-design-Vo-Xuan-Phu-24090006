@@ -1,0 +1,26 @@
+/* =====================================
+   CSS CHO BÀI 1 - MY FIRST JAVASCRIPT CODE
+   ===================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+/* Chỗ hiện kết quả */
+#kq {
+    font-size: 24px;
+    color: #d9534f;
+}
+
+/* Link quay lại mục lục */
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}

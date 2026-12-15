@@ -1,0 +1,41 @@
+/* =====================================
+   CSS CHO BÀI 3 - Ô VUÔNG XÁM ĐỎ XEN KẼ
+   ===================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Kiểu chung cho mọi ô vuông */
+.square {
+    height: 40px;
+    width: 40px;
+    float: left;               /* xếp các ô nằm ngang */
+    border: 1px solid gray;
+    margin-left: 5px;
+    margin-bottom: 5px;
+}
+
+/* Hàng màu xám */
+.gray {
+    background: #c0c0c0;
+}
+
+/* Hàng màu đỏ */
+.red {
+    background: red;
+    border-color: red;
+}
+
+/* Link quay lại mục lục */
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}

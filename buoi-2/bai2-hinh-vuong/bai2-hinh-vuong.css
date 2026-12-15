@@ -1,0 +1,29 @@
+/* =====================================
+   CSS CHO BÀI 2 - VẼ HÌNH VUÔNG
+   ===================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Mỗi hình vuông màu đỏ, kích thước 100x100 */
+.hinhvuong {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin: 10px;
+    display: inline-block;   /* để các hình vuông nằm cùng 1 hàng */
+}
+
+/* Link quay lại mục lục */
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}

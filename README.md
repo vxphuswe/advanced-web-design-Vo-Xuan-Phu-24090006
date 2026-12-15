@@ -3,12 +3,20 @@
 - **Sinh viên:** Võ Xuân Phú
 - **MSSV:** 24090006
 
-## Danh sách bài
+## Buổi 1 - HTML & CSS
 
 | STT | Bài | Xem trang web | Code |
 |---|---|---|---|
 | 1 | Women's Products | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/women-products/) | [Code](women-products) |
 | 2 | Áo Dài Việt Nam | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/ao-dai-viet-nam/) | [Code](ao-dai-viet-nam) |
+
+## Buổi 2 - JavaScript cơ bản
+
+| STT | Bài | Xem trang web | Code |
+|---|---|---|---|
+| 1 | My First JavaScript Code | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-2/bai1-hello/bai1-hello.html) | [Code](buoi-2/bai1-hello) |
+| 2 | Vẽ 4 x 4 hình vuông | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-2/bai2-hinh-vuong/bai2-hinh-vuong.html) | [Code](buoi-2/bai2-hinh-vuong) |
+| 3 | Ô vuông xám đỏ xen kẽ | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-2/bai3-o-vuong-xen-ke/bai3-o-vuong-xen-ke.html) | [Code](buoi-2/bai3-o-vuong-xen-ke) |
 
 ## Công nghệ sử dụng
 
