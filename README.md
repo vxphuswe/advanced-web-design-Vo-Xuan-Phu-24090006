@@ -23,6 +23,7 @@
 | STT | Bài | Xem trang web | Code |
 |---|---|---|---|
 | 1 | Clothes (thêm sản phẩm, tính tổng) | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-3/clothes/clothes.html) | [Code](buoi-3/clothes) |
+| 2 | Bảng điểm | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-3/bangdiem/bangdiem.html) | [Code](buoi-3/bangdiem) |
 
 ## Công nghệ sử dụng
 

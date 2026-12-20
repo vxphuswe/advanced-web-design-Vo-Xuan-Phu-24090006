@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng điểm của em</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 32px 16px;
+            background: #f4f4f4;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+
+        .khung-bang-diem {
+            width: min(100%, 850px);
+            margin: 24px auto;
+            padding: 28px;
+            border: 2px solid #e34b56;
+            background: #aaa;
+        }
+
+        h1 {
+            margin: 0 0 24px;
+            color: #376bc0;
+            text-align: center;
+            font-size: clamp(26px, 5vw, 40px);
+        }
+
+        .dong {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            align-items: center;
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        label {
+            font-size: 18px;
+        }
+
+        input,
+        select {
+            min-height: 42px;
+            padding: 8px 10px;
+            border: 1px solid #bbb;
+            border-radius: 3px;
+            background: #fff;
+            font: inherit;
+        }
+
+        .ket-qua {
+            min-height: 42px;
+            padding: 10px;
+            background: #f1f0e9;
+            font-size: 18px;
+        }
+
+        .xep-loai {
+            min-height: 42px;
+            margin: 22px 0;
+            color: #dc3545;
+            font-size: 28px;
+        }
+
+        .nut-bam {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        button {
+            min-width: 100px;
+            padding: 10px 18px;
+            border: 0;
+            border-radius: 4px;
+            background: #376bc0;
+            color: #fff;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background: #666;
+        }
+
+        button:hover {
+            filter: brightness(0.9);
+        }
+
+        @media (max-width: 520px) {
+            .khung-bang-diem {
+                padding: 20px 16px;
+            }
+
+            .dong {
+                grid-template-columns: 1fr;
+                gap: 6px;
+            }
+        }
+    </style>
+    <script src="bangdiem.js" defer></script>
+</head>
+<body>
+    <main class="khung-bang-diem">
+        <h1>BẢNG ĐIỂM CỦA EM</h1>
+
+        <form id="form-bang-diem">
+            <div class="dong">
+                <label for="diem-hoc-ky-1">Điểm học kỳ 1:</label>
+                <input id="diem-hoc-ky-1" name="diemHocKy1" type="number"
+                    min="0" max="10" step="0.1" placeholder="Nhập điểm từ 0 đến 10" required>
+            </div>
+
+            <div class="dong">
+                <label for="diem-hoc-ky-2">Điểm học kỳ 2:</label>
+                <input id="diem-hoc-ky-2" name="diemHocKy2" type="number"
+                    min="0" max="10" step="0.1" placeholder="Nhập điểm từ 0 đến 10" required>
+            </div>
+
+            <div class="dong">
+                <label for="nam-hoc">Năm:</label>
+                <select id="nam-hoc" name="namHoc">
+                    <option value="1">Năm 1</option>
+                    <option value="2">Năm 2</option>
+                    <option value="3">Năm 3</option>
+                </select>
+            </div>
+
+            <div class="dong">
+                <span>Điểm tổng kết:</span>
+                <output class="ket-qua" id="diem-tong-ket" aria-live="polite">Chưa có kết quả</output>
+            </div>
+
+            <p class="xep-loai" id="xep-loai" aria-live="polite"></p>
+
+            <div class="nut-bam">
+                <button type="submit">Tính điểm</button>
+                <button type="reset">Làm lại</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
