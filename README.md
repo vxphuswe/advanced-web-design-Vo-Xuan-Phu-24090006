@@ -18,6 +18,12 @@
 | 2 | Vẽ 4 x 4 hình vuông | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-2/bai2-hinh-vuong/bai2-hinh-vuong.html) | [Code](buoi-2/bai2-hinh-vuong) |
 | 3 | Ô vuông xám đỏ xen kẽ | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-2/bai3-o-vuong-xen-ke/bai3-o-vuong-xen-ke.html) | [Code](buoi-2/bai3-o-vuong-xen-ke) |
 
+## Buổi 3 - JavaScript: Form và Table
+
+| STT | Bài | Xem trang web | Code |
+|---|---|---|---|
+| 1 | Clothes (thêm sản phẩm, tính tổng) | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-3/clothes/clothes.html) | [Code](buoi-3/clothes) |
+
 ## Công nghệ sử dụng
 
 - HTML5

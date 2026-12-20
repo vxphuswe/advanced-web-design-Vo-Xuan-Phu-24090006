@@ -1,0 +1,125 @@
+/* =====================================
+   CSS CHO BÀI CLOTHES
+   ===================================== */
+
+/* Reset: bỏ khoảng trống mặc định, width tính luôn padding và border */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #333;
+    padding: 40px 20px;
+}
+
+/* ---------- Khung trắng chứa toàn bộ bài ---------- */
+.section {
+    max-width: 800px;
+    margin: 0 auto;              /* căn giữa màn hình */
+    background-color: #fff;
+    border: 2px solid #3f3fa8;   /* viền xanh tím giống hình mẫu */
+    padding: 30px 60px 40px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+/* ---------- Form ---------- */
+/* Mỗi thẻ p là 1 hàng: nhãn bên trái, ô nhập bên phải (dùng flex) */
+#frm p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#frm label {
+    width: 200px;                /* nhãn rộng cố định để các ô nhập thẳng hàng */
+    font-size: 16px;
+}
+
+#frm input {
+    flex: 1;                     /* ô nhập chiếm hết phần còn lại */
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+}
+
+/* Khi bấm vào ô nhập thì viền đổi màu */
+#frm input:focus {
+    outline: none;
+    border-color: #3f3fa8;
+}
+
+/* ---------- Nút ---------- */
+.buttons {
+    gap: 10px;                   /* khoảng cách giữa 2 nút */
+}
+
+.btn-add,
+.btn-cancel {
+    padding: 8px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Nút Add: nền đen giống hình mẫu */
+.btn-add {
+    background-color: #343a40;
+    color: #fff;
+    border: none;
+}
+
+.btn-add:hover {
+    background-color: #1d2124;
+}
+
+/* Nút Cancel: nền trắng viền xám */
+.btn-cancel {
+    background-color: #fff;
+    color: #343a40;
+    border: 1px solid #343a40;
+}
+
+.btn-cancel:hover {
+    background-color: #f2f2f2;
+}
+
+/* ---------- Bảng ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;   /* gộp viền 2 ô sát nhau thành 1 đường */
+    margin-top: 25px;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 14px 20px;
+}
+
+/* Dòng tiêu đề: nền đen chữ trắng */
+thead th {
+    background-color: #343a40;
+    color: #fff;
+}
+
+/* Các dòng sản phẩm: dòng chẵn có nền xám nhạt cho dễ nhìn */
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Dòng tổng: có đường kẻ phía trên, chữ đậm */
+tfoot td {
+    border-top: 2px solid #dee2e6;
+    font-weight: bold;
+}
