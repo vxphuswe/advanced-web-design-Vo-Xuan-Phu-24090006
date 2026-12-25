@@ -25,6 +25,12 @@
 | 1 | Clothes (thêm sản phẩm, tính tổng) | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-3/clothes/clothes.html) | [Code](buoi-3/clothes) |
 | 2 | Bảng điểm | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-3/bangdiem/bangdiem.html) | [Code](buoi-3/bangdiem) |
 
+## Buổi 4 - JavaScript: Mảng và Đối tượng
+
+| STT | Bài | Xem trang web | Code |
+|---|---|---|---|
+| 1 | Shop Thời Trang (Nam & Nữ) | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-4/thoi-trang/thoi-trang.html) | [Code](buoi-4/thoi-trang) |
+
 ## Công nghệ sử dụng
 
 - HTML5

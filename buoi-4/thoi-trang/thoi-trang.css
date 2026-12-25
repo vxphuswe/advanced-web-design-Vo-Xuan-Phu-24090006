@@ -1,0 +1,265 @@
+/* ===== CÀI ĐẶT CHUNG ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* ===== THANH HEADER ===== */
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;                /* xếp logo, menu, ô tìm kiếm cùng 1 hàng */
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #222;
+}
+
+.logo-name {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Menu ngang */
+.menu {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    font-weight: 600;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #c0392b;
+    border-bottom-color: #c0392b;
+}
+
+/* Ô tìm kiếm */
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+
+.search-box input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 190px;
+}
+
+.search-box button {
+    padding: 8px 14px;
+    border: 1px solid #dc3545;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #dc3545;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.search-box button:hover {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* ===== KHUNG NỘI DUNG CHÍNH ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px 50px;
+}
+
+.section {
+    margin-bottom: 45px;
+}
+
+.section-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    letter-spacing: 0.5px;
+}
+
+.man-title {
+    color: #1e293b;
+    border-left: 5px solid #0d6efd;
+    padding-left: 12px;
+}
+
+.women-title {
+    color: #9b1c1c;
+    text-align: center;
+}
+
+/* ===== LƯỚI 4 SẢN PHẨM MỖI HÀNG ===== */
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   /* 4 cột bằng nhau giống col-3 */
+    gap: 20px;
+}
+
+/* ===== THẺ SẢN PHẨM (CARD) ===== */
+.card {
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;     /* cắt ảnh vừa khung, không bị méo */
+    object-position: top;  /* ưu tiên giữ phần đầu người mẫu */
+    display: block;
+    background-color: #eee;
+}
+
+.card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;             /* đẩy nút Đặt mua xuống sát đáy đều nhau */
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 6px;
+}
+
+.card-code {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+.card-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 14px;
+}
+
+/* Giá cũ bị gạch ngang (dùng cho Thời Trang Nữ) */
+.old-price {
+    font-size: 14px;
+    font-weight: 400;
+    color: #6b7280;
+    text-decoration: line-through;
+    margin-left: 8px;
+}
+
+/* ===== NÚT ĐẶT MUA ===== */
+.btn {
+    display: inline-block;
+    margin-top: auto;    /* căn các nút nằm thẳng hàng nhau */
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    width: fit-content;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.88;
+}
+
+.btn-men {
+    background-color: #0d6efd;   /* nút xanh dương cho Thời Trang Nam */
+}
+
+.btn-women {
+    background-color: #dc3545;   /* nút đỏ cho Thời Trang Nữ */
+}
+
+.empty-msg {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #6b7280;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px dashed #ccc;
+}
+
+/* ===== CHÂN TRANG ===== */
+.footer {
+    text-align: center;
+    padding: 18px 20px;
+    background-color: #fff;
+    border-top: 1px solid #e5e7eb;
+    color: #555;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE (MÁY TÍNH BẢNG & ĐIỆN THOẠI) ===== */
+@media (max-width: 992px) {
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        flex: 1;
+    }
+}

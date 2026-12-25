@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Thời Trang - Mảng và Đối tượng</title>
+    <!-- Nối file CSS riêng để quản lý giao diện -->
+    <link rel="stylesheet" href="thoi-trang.css">
+</head>
+<body>
+    <!-- ===================== PHẦN ĐẦU TRANG (HEADER) ===================== -->
+    <header class="header">
+        <div class="header-inner">
+            <!-- Logo và tên shop -->
+            <a href="#" class="logo">
+                <span class="logo-name">Shop Thời Trang</span>
+            </a>
+
+            <!-- Menu điều hướng -->
+            <nav class="menu" aria-label="Menu chính">
+                <a href="#" class="active">Trang chủ</a>
+                <a href="#men-section">Thời Trang Nam</a>
+                <a href="#woment-section">Thời Trang Nữ</a>
+                <a href="#footer">Tin Tức</a>
+            </nav>
+
+            <!-- Ô tìm kiếm sản phẩm -->
+            <div class="search-box">
+                <input type="text" id="keyword" placeholder="Tìm kiếm sản phẩm...">
+                <button type="button" onclick="searchProducts()">Tìm Kiếm</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== NỘI DUNG CHÍNH ===================== -->
+    <main class="container">
+        <!-- Khu vực Thời Trang Nam -->
+        <section class="section" id="men-section">
+            <h2 class="section-title man-title">THỜI TRANG NAM</h2>
+            <!-- Thẻ div rỗng có id="men", JavaScript sẽ đổ sản phẩm nam vào đây -->
+            <div class="product-list" id="men"></div>
+        </section>
+
+        <!-- Khu vực Thời Trang Nữ -->
+        <section class="section" id="woment-section">
+            <h2 class="section-title women-title">THỜI TRANG NỮ</h2>
+            <!-- Thẻ div rỗng có id="woment", JavaScript sẽ đổ sản phẩm nữ vào đây -->
+            <div class="product-list" id="woment"></div>
+        </section>
+    </main>
+
+    <!-- ===================== CHÂN TRANG (FOOTER) ===================== -->
+    <footer class="footer" id="footer">
+        <p>Bài tập Buổi 4 - Mảng &amp; Đối tượng (JavaScript) | Võ Xuân Phú - MSSV: 24090006</p>
+    </footer>
+
+    <!-- Đặt thẻ script cuối body để HTML tải xong trước khi JS tìm thẻ id="men", id="woment" -->
+    <script src="thoi-trang.js"></script>
+</body>
+</html>
