@@ -31,6 +31,13 @@
 |---|---|---|---|
 | 1 | Shop Thời Trang (Nam & Nữ) | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-4/thoi-trang/thoi-trang.html) | [Code](buoi-4/thoi-trang) |
 
+## Buổi 5 - Node.js & ES6 Destructuring
+
+| STT | Bài | Code |
+|---|---|---|
+| 1 | Demo Destructuring mảng đối tượng (`demo1.js`) | [Code](buoi-5/demo1.js) |
+| 2 | Destructuring mảng (`destructuring.js`) | [Code](buoi-5/destructuring.js) |
+
 ## Công nghệ sử dụng
 
 - HTML5
