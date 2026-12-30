@@ -33,10 +33,12 @@
 
 ## Buổi 5 - Node.js & ES6 Destructuring
 
-| STT | Bài | Code |
-|---|---|---|
-| 1 | Demo Destructuring mảng đối tượng (`demo1.js`) | [Code](buoi-5/demo1.js) |
-| 2 | Destructuring mảng (`destructuring.js`) | [Code](buoi-5/destructuring.js) |
+| STT | Bài | Xem trang web | Code |
+|---|---|---|---|
+| 1 | Demo Destructuring mảng đối tượng (`demo1.js`) | — | [Code](buoi-5/demo1.js) |
+| 2 | Destructuring mảng (`destructuring.js`) | — | [Code](buoi-5/destructuring.js) |
+| 3 | Bài 1: Destructuring với `fetch` API (Console) | — | [Code](buoi-5/bai1-fetch-api) |
+| 4 | Bài 2: Destructuring với `fetch` API trả về HTML | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-5/bai2-fetch-html/destructuring.html) | [Code](buoi-5/bai2-fetch-html) |
 
 ## Công nghệ sử dụng
 

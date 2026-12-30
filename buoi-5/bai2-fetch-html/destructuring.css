@@ -1,0 +1,106 @@
+/* ===== CÀI ĐẶT CHUNG ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* ===== TIÊU ĐỀ TRANG ===== */
+.header {
+    text-align: center;
+    padding: 28px 16px 12px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.header code {
+    background-color: #e2e8f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #0f172a;
+}
+
+/* ===== KHUNG CHỨA CÁC CARD ===== */
+.container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;              /* xếp các thẻ nằm ngang */
+    flex-wrap: wrap;            /* hết chỗ thì tự xuống dòng */
+    justify-content: center;
+    gap: 18px;
+}
+
+/* ===== MỖI THẺ USER ===== */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    width: 260px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card .badge {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 18px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #374151;
+    margin: 6px 0;
+    word-break: break-word;
+}
+
+.status {
+    color: #64748b;
+    font-size: 15px;
+    padding: 20px;
+}
+
+.status.error {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+/* ===== RESPONSIVE TRÊN ĐIỆN THOẠI ===== */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}
