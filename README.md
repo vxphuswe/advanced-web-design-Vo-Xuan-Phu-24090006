@@ -39,6 +39,9 @@
 | 2 | Destructuring mảng (`destructuring.js`) | — | [Code](buoi-5/destructuring.js) |
 | 3 | Bài 1: Destructuring với `fetch` API (Console) | — | [Code](buoi-5/bai1-fetch-api) |
 | 4 | Bài 2: Destructuring với `fetch` API trả về HTML | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-5/bai2-fetch-html/destructuring.html) | [Code](buoi-5/bai2-fetch-html) |
+| 5 | Arrow Function (`arrowfunction.js`) | — | [Code](buoi-5/arrowfunction.js) |
+| 6 | Block Scope (`blockscope.js`) | — | [Code](buoi-5/blockscope.js) |
+| 7 | Tính diện tích HCN (Arrow Function) | [Xem](https://vxphuswe.github.io/advanced-web-design-Vo-Xuan-Phu-24090006/buoi-5/dientich-hcn/dientich.html) | [Code](buoi-5/dientich-hcn) |
 
 ## Công nghệ sử dụng
 
